@@ -27,6 +27,19 @@ make qt
 
 ## 提交材料
 
-- 作业报告：`docs/组号-作业报告.md`
-- 演示视频链接：待上传北大网盘后填写
+- 作业报告：`docs/107-作业报告.md`
+
 - 源代码: [https://github.com/shjmdf/Alchemist](https://github.com/shjmdf/Alchemist)
+
+演示视频：
+
+https://disk.pku.edu.cn/link/AA163F2B40324844D0AAD0AF5084237320
+
+文件夹名：程序设计实习-大作业mp4s
+
+有效期限：2027-08-07 22:52
+
+提取码：9527
+
+注：其中"程设-期末大作业.mp4"是录制得到的原始.mov文件直接修改后缀名为.mp4的文件。
+"程设-期末大作业\_转换件.mp4"是使用imovie将.mov文件转换为.mp4的文件。
