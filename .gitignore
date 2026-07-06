@@ -1,0 +1,23 @@
+# 构建产物
+build/
+*.o
+*.obj
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+.qmake.stash
+Makefile.qt
+*.app
+
+# 可执行文件
+backend_demo
+alchemist_qt
+
+# 系统 / 编辑器
+.DS_Store
+*.swp
+*~
+.vscode/
+# 自己的笔记
+self/

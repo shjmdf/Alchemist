@@ -1,0 +1,13 @@
+#pragma once
+// 所有的头文件
+#include "alchemist/AlchemyMap.hpp"
+#include "alchemist/BrewingEngine.hpp"
+#include "alchemist/CustomerSystem.hpp"
+#include "alchemist/GameController.hpp"
+#include "alchemist/Inventory.hpp"
+#include "alchemist/ItemRepository.hpp"
+#include "alchemist/OrderManager.hpp"
+#include "alchemist/PathPlanner.hpp"
+#include "alchemist/ScoringSystem.hpp"
+#include "alchemist/ShopManager.hpp"
+#include "alchemist/types.hpp"
